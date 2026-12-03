@@ -1,0 +1,150 @@
+                                                                                                                                           
+/* VELORA COFFEE - ABOUT PAGE */
+
+body {
+    background-color: #FAF6F1;
+    color: #231914;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.about-header {
+    background-color: #2C1810;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about-header h1 {
+    color: #FFFFFF;
+    font-size: 36px;
+}
+
+.about-header p {
+    color: #E2D6C8;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about h2,
+.mission h2,
+.team h2 {
+    color: #2C1810;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #5C493E;
+}
+
+/* Mission Cards */
+.mission {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+.info-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2D6C8;
+    border-radius: 10px;
+    padding: 25px;
+    width: 250px;
+    text-align: center;
+}
+
+.info-card h2 {
+    color: #2C1810;
+}
+
+.info-card p {
+    color: #5C493E;
+    line-height: 1.7;
+}
+
+/* Team Section */
+.team {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #FFFFFF;
+    border-top: 1px solid #E2D6C8;
+}
+
+.team p {
+    max-width: 650px;
+    margin: auto;
+    color: #5C493E;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background-color: #2C1810;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Hover and Focus */
+a {
+    color: #2C1810;
+    transition: 0.3s;
+}
+
+a:hover,
+a:focus {
+    color: #8C583A;
+    outline-color: #8C583A;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .mission {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-header h1 {
+        font-size: 28px;
+    }
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2C1810;
+    padding: 15px 30px;
+}
+
+nav h2 {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #D6A77A;
+}
